@@ -1,0 +1,124 @@
+body {
+    background: #1e1e1e;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #00aaff;
+    border-bottom: 2px solid #444;
+    padding-bottom: 5px;
+}
+
+.wrapper {
+    background: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+    overflow: hidden;
+}
+        
+.wrapper-vertical {
+    background: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 20px 0;
+    height: 150px;
+}
+
+.mq1 {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #4CAF50;
+}
+        
+.mq2 {
+    font-size: 1.2em;
+    color: #ffc107;
+}
+        
+.mq3 {
+    font-size: 1.2em;
+    color: #03a9f4;
+    height: 100%;
+}
+
+.animated-box {
+    width: 150px;
+    height: 100px;
+    background: #f44336;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.anim-1 {
+    animation-name: slide-and-fade;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in-out;
+}
+
+@keyframes slide-and-fade {
+    0% {
+        transform: translateX(0%);
+        opacity: 1;
+        background-color: #f44336;
+    }
+    50% {
+        opacity: 0.3;
+    }
+    100% {
+        transform: translateX(300%);
+        opacity: 1;
+        background-color: #007bff;
+    }
+}
+        
+.anim-2 {
+    background-color: #9c27b0;
+    animation-name: pulse;
+    animation-duration: 1.5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+        border-radius: 15px;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+        
+.anim-3 {
+    background-color: #ff9800;
+    width: 100px;
+    height: 100px;
+    animation-name: spin;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
